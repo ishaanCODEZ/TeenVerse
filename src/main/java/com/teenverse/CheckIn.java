@@ -1,0 +1,3 @@
+package com.teenverse;
+import jakarta.persistence.*; import java.time.LocalDateTime;
+@Entity public class CheckIn { @Id @GeneratedValue(strategy=GenerationType.IDENTITY) private Long id; private Long userId; private int mood; private int energy; @Column(length=1000) private String reflection; private LocalDateTime createdAt=LocalDateTime.now(); public CheckIn(){} public CheckIn(Long u,int m,int e,String r){userId=u;mood=m;energy=e;reflection=r;} public Long getId(){return id;} public int getMood(){return mood;} public int getEnergy(){return energy;} public String getReflection(){return reflection;} public LocalDateTime getCreatedAt(){return createdAt;} }

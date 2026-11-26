@@ -1,0 +1,3 @@
+package com.teenverse;
+import org.springframework.boot.CommandLineRunner; import org.springframework.context.annotation.*;
+@Configuration class DemoData { @Bean CommandLineRunner seed(UserRepository users,GoalRepository goals){return a->{if(users.count()>0)return; AppUser teen=users.save(new AppUser("ishaan@teenverse.demo","123456","Ishaan Mehta",UserRole.TEEN,1240,6,"Product design & AI")); users.save(new AppUser("mentor@teenverse.demo","123456","Aarav Kapoor",UserRole.MENTOR,0,0,"Career mentoring")); goals.save(new Goal(teen.getId(),"Complete UI/UX learning path",68,"Learning"));goals.save(new Goal(teen.getId(),"Build portfolio case study",40,"Career"));goals.save(new Goal(teen.getId(),"Seven-day focus streak",86,"Well-being"));};}}

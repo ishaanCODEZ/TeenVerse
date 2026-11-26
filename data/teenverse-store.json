@@ -1,0 +1,1409 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "email": "ishaan@teenverse.demo",
+      "password": "123456",
+      "name": "Ishaan Mehta",
+      "role": "TEEN",
+      "xp": 1940,
+      "streak": 11,
+      "focus": "Product Design & AI",
+      "grade": "Undergrad (2nd Year)",
+      "avatar": "IM",
+      "level": 4,
+      "weeklyGoalTarget": 5
+    },
+    {
+      "id": 2,
+      "email": "mentor@teenverse.demo",
+      "password": "123456",
+      "name": "Aarav Kapoor",
+      "role": "MENTOR",
+      "xp": 3800,
+      "streak": 18,
+      "focus": "Career Mentoring & Systems",
+      "title": "Principal Designer & Mentor",
+      "avatar": "AK"
+    },
+    {
+      "id": 3,
+      "email": "parent@teenverse.demo",
+      "password": "123456",
+      "name": "Sunita Mehta",
+      "role": "PARENT",
+      "xp": 450,
+      "streak": 4,
+      "focus": "Parent & Guardian Circle",
+      "studentName": "Ishaan Mehta",
+      "avatar": "SM"
+    },
+    {
+      "id": 4,
+      "email": "admin@teenverse.demo",
+      "password": "123456",
+      "name": "Dr. Evelyn Reed",
+      "role": "INSTITUTION",
+      "xp": 5000,
+      "streak": 30,
+      "focus": "Dean of Student Success",
+      "avatar": "ER"
+    },
+    {
+      "id": 5,
+      "email": "investor@teenverse.demo",
+      "password": "123456",
+      "name": "Victoria Sterling",
+      "role": "INVESTOR",
+      "xp": 8400,
+      "streak": 45,
+      "focus": "Venture Capital & EdTech Scale",
+      "title": "Managing Partner · Horizon EdTech Ventures",
+      "avatar": "VS",
+      "firm": "Horizon EdTech Ventures",
+      "allocation": "$250,000 Lead SAFE"
+    }
+  ],
+  "students": [
+    {
+      "id": 1,
+      "name": "Ishaan Mehta",
+      "email": "ishaan@teenverse.demo",
+      "focus": "Product Design & AI",
+      "xp": 1420,
+      "streak": 6,
+      "energyScore": 4.5,
+      "activeGoals": 3,
+      "completedGoals": 4,
+      "lastCheckin": "Today · 10:30 AM",
+      "avatar": "IM",
+      "tags": [
+        "Design Systems",
+        "AI Ergonomics",
+        "High Momentum"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Aanya Verma",
+      "email": "aanya@teenverse.demo",
+      "focus": "Quantitative Analytics & Systems",
+      "xp": 980,
+      "streak": 4,
+      "energyScore": 3.8,
+      "activeGoals": 2,
+      "completedGoals": 3,
+      "lastCheckin": "Yesterday · 4:15 PM",
+      "avatar": "AV",
+      "tags": [
+        "Data Science",
+        "Research Fellow",
+        "Steady Pace"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Kabir Rao",
+      "email": "kabir@teenverse.demo",
+      "focus": "Distributed Systems & Cloud",
+      "xp": 1560,
+      "streak": 12,
+      "energyScore": 5,
+      "activeGoals": 4,
+      "completedGoals": 6,
+      "lastCheckin": "Today · 8:45 AM",
+      "avatar": "KR",
+      "tags": [
+        "Open Source",
+        "Hackathon Lead",
+        "Deep Diver"
+      ]
+    }
+  ],
+  "habits": [
+    {
+      "id": 1,
+      "userId": 1,
+      "name": "Morning hydration & intention setting",
+      "completed": true,
+      "streak": 7
+    },
+    {
+      "id": 2,
+      "userId": 1,
+      "name": "25-minute deep focus mono-task block",
+      "completed": true,
+      "streak": 6
+    },
+    {
+      "id": 3,
+      "userId": 1,
+      "name": "Screen-free outdoor walk or physical reset",
+      "completed": false,
+      "streak": 5
+    },
+    {
+      "id": 4,
+      "userId": 1,
+      "name": "Evening gratitude & private reflection",
+      "completed": false,
+      "streak": 4
+    }
+  ],
+  "sessions": [
+    {
+      "id": 1794642433681,
+      "mentorId": 2,
+      "studentId": 1,
+      "studentName": "Ishaan Mehta",
+      "title": "Token Architecture Review",
+      "date": "2026-08-30",
+      "time": "5:00 PM",
+      "duration": "30 mins",
+      "status": "Confirmed",
+      "meetUrl": "https://meet.jit.si/teenverse-session-1794642433681",
+      "agenda": "Review taxonomy"
+    },
+    {
+      "id": 1794641440886,
+      "mentorId": 2,
+      "studentId": 1,
+      "studentName": "Ishaan Mehta",
+      "title": "Token Architecture Review",
+      "date": "2026-08-30",
+      "time": "5:00 PM",
+      "duration": "30 mins",
+      "status": "Confirmed",
+      "meetUrl": "https://meet.jit.si/teenverse-session-1794641440886",
+      "agenda": "Review taxonomy"
+    },
+    {
+      "id": 1794641379168,
+      "mentorId": 2,
+      "studentId": 1,
+      "studentName": "Ishaan Mehta",
+      "title": "Token Architecture Review",
+      "date": "2026-08-30",
+      "time": "5:00 PM",
+      "duration": "30 mins",
+      "status": "Confirmed",
+      "meetUrl": "https://meet.jit.si/teenverse-session-1794641379168",
+      "agenda": "Review taxonomy"
+    },
+    {
+      "id": 1794640917874,
+      "mentorId": 2,
+      "studentId": 1,
+      "studentName": "Ishaan Mehta",
+      "title": "Token Architecture Review",
+      "date": "2026-08-30",
+      "time": "5:00 PM",
+      "duration": "30 mins",
+      "status": "Confirmed",
+      "meetUrl": "https://meet.jit.si/teenverse-session-1794640917874",
+      "agenda": "Review taxonomy"
+    },
+    {
+      "id": 401,
+      "mentorId": 2,
+      "studentId": 1,
+      "studentName": "Ishaan Mehta",
+      "title": "Portfolio Narrative & Case Study Review",
+      "date": "2026-08-28",
+      "time": "4:00 PM",
+      "duration": "30 mins",
+      "status": "Confirmed",
+      "meetUrl": "https://meet.jit.si/teenverse-session-ishaan-401",
+      "agenda": "Review user problem statement and design token architecture before final wireframing."
+    },
+    {
+      "id": 402,
+      "mentorId": 2,
+      "studentId": 2,
+      "studentName": "Aanya Verma",
+      "title": "Quantitative Fellowship Applications",
+      "date": "2026-08-29",
+      "time": "11:00 AM",
+      "duration": "45 mins",
+      "status": "Confirmed",
+      "meetUrl": "https://meet.jit.si/teenverse-session-aanya-402",
+      "agenda": "Evaluate fellowship offerings at BioSense Labs and align recommendation letters."
+    }
+  ],
+  "mentorNotes": [
+    {
+      "id": 1794642433683,
+      "mentorId": 2,
+      "studentId": 1,
+      "studentName": "Ishaan Mehta",
+      "category": "Technical",
+      "note": "Demonstrates outstanding architectural depth",
+      "date": "2026-11-14"
+    },
+    {
+      "id": 1794641440887,
+      "mentorId": 2,
+      "studentId": 1,
+      "studentName": "Ishaan Mehta",
+      "category": "Technical",
+      "note": "Demonstrates outstanding architectural depth",
+      "date": "2026-11-14"
+    },
+    {
+      "id": 1794641379170,
+      "mentorId": 2,
+      "studentId": 1,
+      "studentName": "Ishaan Mehta",
+      "category": "Technical",
+      "note": "Demonstrates outstanding architectural depth",
+      "date": "2026-11-14"
+    },
+    {
+      "id": 1794640917875,
+      "mentorId": 2,
+      "studentId": 1,
+      "studentName": "Ishaan Mehta",
+      "category": "Technical",
+      "note": "Demonstrates outstanding architectural depth",
+      "date": "2026-11-14"
+    },
+    {
+      "id": 301,
+      "mentorId": 2,
+      "studentId": 1,
+      "studentName": "Ishaan Mehta",
+      "category": "Career & Portfolio",
+      "note": "Discussed portfolio story structure. Advised emphasizing the problem statement, metrics, and trade-offs rather than jumping straight to high-fidelity UI.",
+      "date": "2026-08-22"
+    },
+    {
+      "id": 302,
+      "mentorId": 2,
+      "studentId": 2,
+      "studentName": "Aanya Verma",
+      "category": "Research & Applications",
+      "note": "Reviewed data science fellowship pathways. Connected Aanya with Dr. Harrison at BioSense Labs for upcoming internships.",
+      "date": "2026-08-24"
+    }
+  ],
+  "parentKudos": [
+    {
+      "id": 1795069538673,
+      "studentId": 1,
+      "sender": "Sunita Mehta (Mom)",
+      "message": "pooo",
+      "sticker": "💖 Proud of You",
+      "date": "2026-11-19",
+      "read": false
+    },
+    {
+      "id": 1795064369612,
+      "studentId": 1,
+      "sender": "Sunita Mehta (Mom)",
+      "message": "love you more than anyone",
+      "sticker": "💖 Proud of You",
+      "date": "2026-11-19",
+      "read": false
+    },
+    {
+      "id": 1794926130278,
+      "studentId": 1,
+      "sender": "Sunita Mehta (Mom)",
+      "message": "i love you my son",
+      "sticker": "💖 Proud of You",
+      "date": "2026-11-17",
+      "read": false
+    },
+    {
+      "id": 1794642433684,
+      "studentId": 1,
+      "sender": "Sunita Mehta (Mom)",
+      "message": "Super proud of your consistency!",
+      "sticker": "💖 Proud of You",
+      "date": "2026-11-14",
+      "read": false
+    },
+    {
+      "id": 1794641440889,
+      "studentId": 1,
+      "sender": "Sunita Mehta (Mom)",
+      "message": "Super proud of your consistency!",
+      "sticker": "💖 Proud of You",
+      "date": "2026-11-14",
+      "read": false
+    },
+    {
+      "id": 1794641379172,
+      "studentId": 1,
+      "sender": "Sunita Mehta (Mom)",
+      "message": "Super proud of your consistency!",
+      "sticker": "💖 Proud of You",
+      "date": "2026-11-14",
+      "read": false
+    },
+    {
+      "id": 1794640917876,
+      "studentId": 1,
+      "sender": "Sunita Mehta (Mom)",
+      "message": "Super proud of your consistency!",
+      "sticker": "💖 Proud of You",
+      "date": "2026-11-14",
+      "read": false
+    },
+    {
+      "id": 501,
+      "studentId": 1,
+      "sender": "Sunita Mehta (Mom)",
+      "message": "So proud of your 6-day study streak and how well you are managing your project workload without stressing out!",
+      "date": "2026-08-26",
+      "sticker": "🌟 Star Scholar",
+      "read": false
+    }
+  ],
+  "goals": [
+    {
+      "id": 101,
+      "userId": 1,
+      "title": "Complete UI/UX design systems case study",
+      "progress": 95,
+      "category": "Career",
+      "targetDate": "2026-09-10",
+      "completed": false
+    },
+    {
+      "id": 102,
+      "userId": 1,
+      "title": "Master Deep Work 25m focus ritual (5x/week)",
+      "progress": 86,
+      "category": "Well-being",
+      "targetDate": "2026-08-30",
+      "completed": false
+    },
+    {
+      "id": 103,
+      "userId": 1,
+      "title": "Finish Applied AI & Prompt Engineering sprint",
+      "progress": 50,
+      "category": "Learning",
+      "targetDate": "2026-09-05",
+      "completed": false
+    },
+    {
+      "id": 104,
+      "userId": 1,
+      "title": "Conduct informational interview with Senior UX Lead",
+      "progress": 100,
+      "category": "Career",
+      "targetDate": "2026-08-20",
+      "completed": true
+    },
+    {
+      "id": 1794640917861,
+      "userId": 1,
+      "title": "Master Distributed Systems & AI",
+      "category": "Learning",
+      "progress": 0,
+      "targetDate": "2026-09-30",
+      "completed": false
+    },
+    {
+      "id": 1794641379155,
+      "userId": 1,
+      "title": "Master Distributed Systems & AI",
+      "category": "Learning",
+      "progress": 0,
+      "targetDate": "2026-09-30",
+      "completed": false
+    },
+    {
+      "id": 1794641440872,
+      "userId": 1,
+      "title": "Master Distributed Systems & AI",
+      "category": "Learning",
+      "progress": 0,
+      "targetDate": "2026-09-30",
+      "completed": false
+    },
+    {
+      "id": 1794642433659,
+      "userId": 1,
+      "title": "Master Distributed Systems & AI",
+      "category": "Learning",
+      "progress": 0,
+      "targetDate": "2026-09-30",
+      "completed": false
+    }
+  ],
+  "checkins": [
+    {
+      "id": 201,
+      "userId": 1,
+      "mood": 4,
+      "energy": 4,
+      "reflection": "Great momentum today. Finished wireframes for the campus redesign without feeling scattered.",
+      "sentiment": "Positive & Focused",
+      "createdAt": "2026-11-13T07:21:48.507Z"
+    },
+    {
+      "id": 202,
+      "userId": 1,
+      "mood": 3,
+      "energy": 3,
+      "reflection": "Felt slight screen fatigue in the afternoon, took a 10m mindful walk and recharged.",
+      "sentiment": "Mindful Recovery",
+      "createdAt": "2026-11-12T07:21:48.508Z"
+    },
+    {
+      "id": 203,
+      "userId": 1,
+      "mood": 5,
+      "energy": 5,
+      "reflection": "Had an inspiring breakthrough on generative AI workflow architecture.",
+      "sentiment": "High Inspiration",
+      "createdAt": "2026-11-11T07:21:48.508Z"
+    },
+    {
+      "id": 1794640917864,
+      "userId": 1,
+      "mood": 5,
+      "energy": 5,
+      "reflection": "Sensational automated verification test!",
+      "sentiment": "Energized & Flowing",
+      "createdAt": "2026-11-14T07:21:57.864Z"
+    },
+    {
+      "id": 1794641379159,
+      "userId": 1,
+      "mood": 5,
+      "energy": 5,
+      "reflection": "Sensational automated verification test!",
+      "sentiment": "Energized & Flowing",
+      "createdAt": "2026-11-14T07:29:39.159Z"
+    },
+    {
+      "id": 1794641440875,
+      "userId": 1,
+      "mood": 5,
+      "energy": 5,
+      "reflection": "Sensational automated verification test!",
+      "sentiment": "Energized & Flowing",
+      "createdAt": "2026-11-14T07:30:40.875Z"
+    },
+    {
+      "id": 1794642433665,
+      "userId": 1,
+      "mood": 5,
+      "energy": 5,
+      "reflection": "Sensational automated verification test!",
+      "sentiment": "Energized & Flowing",
+      "createdAt": "2026-11-14T07:47:13.665Z"
+    },
+    {
+      "id": 1794926009862,
+      "userId": 1,
+      "mood": 4,
+      "energy": 4,
+      "reflection": "",
+      "sentiment": "Good & Focused",
+      "createdAt": "2026-11-17T14:33:29.862Z"
+    }
+  ],
+  "events": [
+    {
+      "id": 1,
+      "title": "Design Systems Lab & Token Workshop",
+      "date": "Aug 28 · 4:00 PM",
+      "type": "Workshop",
+      "organizer": "TeenVerse Collective",
+      "rsvp": true,
+      "attendees": 48,
+      "description": "Hands-on live token architecture walkthrough with Aarav Kapoor."
+    },
+    {
+      "id": 2,
+      "title": "Campus Open Source Hack Night",
+      "date": "Sep 02 · 6:00 PM",
+      "type": "Community",
+      "organizer": "Dev Club",
+      "rsvp": false,
+      "attendees": 112,
+      "description": "Collaborative build night for open-source student tooling."
+    },
+    {
+      "id": 3,
+      "title": "Mindful Tech: Overcoming Doomscrolling",
+      "date": "Sep 07 · 5:30 PM",
+      "type": "Well-being",
+      "organizer": "Wellness Guild",
+      "rsvp": false,
+      "attendees": 64,
+      "description": "Practical dopamine reset and cognitive ergonomics strategies."
+    },
+    {
+      "id": 4,
+      "title": "1-on-1 Mentor Office Hours with Aarav",
+      "date": "Thu · 4:00 PM",
+      "type": "Mentorship",
+      "organizer": "Career Hub",
+      "rsvp": true,
+      "attendees": 1,
+      "description": "One-on-one portfolio review and graduation roadmap."
+    }
+  ],
+  "opportunities": [
+    {
+      "id": 1,
+      "title": "Product Design Fellowship 2026",
+      "org": "Figma & Open Design",
+      "tag": "Applications Open",
+      "deadline": "Sep 15",
+      "stipend": "$2,500 grant",
+      "match": "98% Match",
+      "type": "Fellowship",
+      "remote": true
+    },
+    {
+      "id": 2,
+      "title": "Student AI Innovation Sprint",
+      "org": "Google DeepMind Campus",
+      "tag": "Hackathon",
+      "deadline": "Sep 22",
+      "stipend": "$10k Prize Pool",
+      "match": "94% Match",
+      "type": "Hackathon",
+      "remote": true
+    },
+    {
+      "id": 3,
+      "title": "Digital Health & Well-being Research Intern",
+      "org": "BioSense Labs",
+      "tag": "Remote Internship",
+      "deadline": "Oct 01",
+      "stipend": "$32/hr",
+      "match": "88% Match",
+      "type": "Internship",
+      "remote": true
+    },
+    {
+      "id": 4,
+      "title": "Front-End Architecture Scholar Program",
+      "org": "Vercel Student Grant",
+      "tag": "Grants Open",
+      "deadline": "Oct 15",
+      "stipend": "$5,000 grant",
+      "match": "91% Match",
+      "type": "Grant",
+      "remote": true
+    }
+  ],
+  "modules": [
+    {
+      "id": 1,
+      "title": "Human-Centred Systems Design",
+      "category": "Design",
+      "lessons": 6,
+      "completed": 4,
+      "xp": 300,
+      "summary": "Principles of intuitive UX, cognitive ergonomics, and design tokens."
+    },
+    {
+      "id": 2,
+      "title": "Managing Digital Overload & Dopamine",
+      "category": "Wellness",
+      "lessons": 5,
+      "completed": 3,
+      "xp": 250,
+      "summary": "Neurological resets, notification audits, and deep focus rituals."
+    },
+    {
+      "id": 3,
+      "title": "Generative AI & Practical Prompt Craft",
+      "category": "Technology",
+      "lessons": 8,
+      "completed": 4,
+      "xp": 400,
+      "summary": "Building intelligent workflows, LLM prompting strategies, and ethics."
+    },
+    {
+      "id": 4,
+      "title": "Student Financial Foundations",
+      "category": "Life Skills",
+      "lessons": 4,
+      "completed": 1,
+      "xp": 200,
+      "summary": "Budgeting, seed grants, scholarships, and freelance contracts."
+    }
+  ],
+  "projects": [
+    {
+      "id": 1794642433673,
+      "userId": 1,
+      "title": "AI Study Assistant UI",
+      "category": "UX Case Study",
+      "description": "Automated test project",
+      "tags": [
+        "Design System"
+      ],
+      "progress": 50,
+      "liveUrl": "https://github.com/teenverse",
+      "date": "Aug 2026",
+      "status": "In Progress"
+    },
+    {
+      "id": 1794641440878,
+      "userId": 1,
+      "title": "AI Study Assistant UI",
+      "category": "UX Case Study",
+      "description": "Automated test project",
+      "tags": [
+        "Design System"
+      ],
+      "progress": 50,
+      "liveUrl": "https://github.com/teenverse",
+      "date": "Aug 2026",
+      "status": "In Progress"
+    },
+    {
+      "id": 1794641379161,
+      "userId": 1,
+      "title": "AI Study Assistant UI",
+      "category": "UX Case Study",
+      "description": "Automated test project",
+      "tags": [
+        "Design System"
+      ],
+      "progress": 50,
+      "liveUrl": "https://github.com/teenverse",
+      "date": "Aug 2026",
+      "status": "In Progress"
+    },
+    {
+      "id": 1794640917867,
+      "userId": 1,
+      "title": "AI Study Assistant UI",
+      "category": "UX Case Study",
+      "description": "Automated test project",
+      "tags": [
+        "Design System"
+      ],
+      "progress": 50,
+      "liveUrl": "https://github.com/teenverse",
+      "date": "Aug 2026",
+      "status": "In Progress"
+    },
+    {
+      "id": 1,
+      "userId": 1,
+      "title": "Campus Transit & Accessibility Redesign",
+      "category": "UX Case Study",
+      "description": "A complete UX overhaul of student campus navigation, cutting map search time by 42%.",
+      "tags": [
+        "Figma",
+        "User Research",
+        "Design System"
+      ],
+      "progress": 85,
+      "liveUrl": "https://github.com/teenverse/transit-ux",
+      "date": "Aug 2026",
+      "status": "In Review"
+    },
+    {
+      "id": 2,
+      "userId": 1,
+      "title": "Digital Well-being Patterns in Undergrads",
+      "category": "Research Paper",
+      "description": "Biometric study and survey on notification fatigue, dopamine resets, and focus recovery velocity.",
+      "tags": [
+        "Data Science",
+        "Psychology",
+        "Biometrics"
+      ],
+      "progress": 100,
+      "liveUrl": "https://teenverse.demo/research/digital-wellness-2026",
+      "date": "Jul 2026",
+      "status": "Published"
+    }
+  ],
+  "clubs": [
+    {
+      "id": 1,
+      "name": "TeenVerse Design Collective",
+      "category": "Design",
+      "members": 142,
+      "description": "Weekly critiques, token architecture, and Figma build sprints.",
+      "joined": true
+    },
+    {
+      "id": 2,
+      "name": "AI & Neural Systems Guild",
+      "category": "Technology",
+      "members": 119,
+      "description": "Deep learning paper discussions and prompt engineering sprints.",
+      "joined": false
+    },
+    {
+      "id": 3,
+      "name": "Deep Work & Focus Circle",
+      "category": "Wellness",
+      "members": 88,
+      "description": "Silent study sprints & wellness accountability.",
+      "joined": true
+    },
+    {
+      "id": 4,
+      "name": "Student Founders & Grant Builders",
+      "category": "Career",
+      "members": 95,
+      "description": "Pitch decks, seed grants, and building compounding projects.",
+      "joined": false
+    }
+  ],
+  "discussions": [
+    {
+      "id": 1794642433677,
+      "author": "Ishaan Mehta",
+      "authorRole": "Student",
+      "title": "How to scale UI tokens",
+      "content": "Discussion from test runner",
+      "time": "Just now",
+      "upvotes": 1,
+      "replies": 0,
+      "tag": "Community"
+    },
+    {
+      "id": 1794641440881,
+      "author": "Ishaan Mehta",
+      "authorRole": "Student",
+      "title": "How to scale UI tokens",
+      "content": "Discussion from test runner",
+      "time": "Just now",
+      "upvotes": 1,
+      "replies": 0,
+      "tag": "Community"
+    },
+    {
+      "id": 1794641379164,
+      "author": "Ishaan Mehta",
+      "authorRole": "Student",
+      "title": "How to scale UI tokens",
+      "content": "Discussion from test runner",
+      "time": "Just now",
+      "upvotes": 1,
+      "replies": 0,
+      "tag": "Community"
+    },
+    {
+      "id": 1794640917870,
+      "author": "Ishaan Mehta",
+      "authorRole": "Student",
+      "title": "How to scale UI tokens",
+      "content": "Discussion from test runner",
+      "time": "Just now",
+      "upvotes": 1,
+      "replies": 0,
+      "tag": "Community"
+    },
+    {
+      "id": 1,
+      "author": "Ishaan Mehta",
+      "authorRole": "Student",
+      "title": "Tips for structuring the problem statement in UX case studies?",
+      "content": "What level of detail do hiring managers look for in early user research synthesis vs final UI tokens?",
+      "time": "2h ago",
+      "upvotes": 14,
+      "replies": 3,
+      "tag": "Portfolio"
+    },
+    {
+      "id": 2,
+      "author": "Aanya Verma",
+      "authorRole": "Student",
+      "title": "Top datasets for mental health & focus research",
+      "content": "Sharing the open biometric focus dataset curated by BioSense Labs for upcoming student hackathons.",
+      "time": "5h ago",
+      "upvotes": 22,
+      "replies": 5,
+      "tag": "Research"
+    },
+    {
+      "id": 3,
+      "author": "Aarav Kapoor",
+      "authorRole": "Mentor",
+      "title": "Mentor Insight: Why consistency beats intensity every single time",
+      "content": "Small compounding 25-minute focus sprints done daily will always outperform 10-hour weekend burnout marathons.",
+      "time": "1d ago",
+      "upvotes": 46,
+      "replies": 12,
+      "tag": "Mindset"
+    }
+  ],
+  "badges": [
+    {
+      "id": "streak-6",
+      "name": "6-Day Focus Streak",
+      "desc": "Maintained 6 consecutive days of deep mono-tasking",
+      "icon": "fire",
+      "unlocked": true,
+      "date": "Unlocked Yesterday",
+      "xp": 50
+    },
+    {
+      "id": "mindful-5",
+      "name": "Mindful Master",
+      "desc": "Logged 5+ encrypted wellness reflections",
+      "icon": "heart",
+      "unlocked": true,
+      "date": "Unlocked 2d ago",
+      "xp": 75
+    },
+    {
+      "id": "systems-sprint",
+      "name": "System Crafter",
+      "desc": "Completed the Design Systems & Token sprint",
+      "icon": "compass",
+      "unlocked": true,
+      "date": "Unlocked Aug 20",
+      "xp": 100
+    },
+    {
+      "id": "case-study-1",
+      "name": "Case Study 1.0",
+      "desc": "Published first public portfolio case study",
+      "icon": "award",
+      "unlocked": true,
+      "date": "Unlocked Aug 22",
+      "xp": 150
+    },
+    {
+      "id": "pomodoro-pro",
+      "name": "Pomodoro Titan",
+      "desc": "Completed 20+ focused 25-minute sprints",
+      "icon": "clock",
+      "unlocked": true,
+      "date": "Unlocked Aug 24",
+      "xp": 100
+    },
+    {
+      "id": "mentor-sync",
+      "name": "Proactive Mentee",
+      "desc": "Completed 2+ 1-on-1 career review sessions",
+      "icon": "users",
+      "unlocked": true,
+      "date": "Unlocked Aug 25",
+      "xp": 80
+    },
+    {
+      "id": "ai-prompt-master",
+      "name": "Prompt Engineer",
+      "desc": "Mastered generative AI workflows and safety",
+      "icon": "sparkles",
+      "unlocked": false,
+      "progress": "75%",
+      "xp": 120
+    },
+    {
+      "id": "zen-shield",
+      "name": "Digital Detox Hero",
+      "desc": "Achieved 90+ Digital Wellness Index score",
+      "icon": "shield",
+      "unlocked": false,
+      "progress": "85%",
+      "xp": 150
+    }
+  ],
+  "investorInterests": [
+    {
+      "id": "INV-1794642433688",
+      "name": "Horizon Syndicate Partner",
+      "email": "partner@horizon.vc",
+      "fund": "Horizon EdTech",
+      "checkSize": "$100,000",
+      "note": "Requested confidential data room and cap table packet.",
+      "createdAt": "2026-11-14T07:47:13.688Z"
+    },
+    {
+      "id": "INV-1794641440894",
+      "name": "Horizon Syndicate Partner",
+      "email": "partner@horizon.vc",
+      "fund": "Horizon EdTech",
+      "checkSize": "$100,000",
+      "note": "Requested confidential data room and cap table packet.",
+      "createdAt": "2026-11-14T07:30:40.894Z"
+    },
+    {
+      "id": "INV-1794641379177",
+      "name": "Horizon Syndicate Partner",
+      "email": "partner@horizon.vc",
+      "fund": "Horizon EdTech",
+      "checkSize": "$100,000",
+      "note": "Requested confidential data room and cap table packet.",
+      "createdAt": "2026-11-14T07:29:39.177Z"
+    },
+    {
+      "id": "INV-1794640917880",
+      "name": "Horizon Syndicate Partner",
+      "email": "partner@horizon.vc",
+      "fund": "Horizon EdTech",
+      "checkSize": "$100,000",
+      "note": "Requested confidential data room and cap table packet.",
+      "createdAt": "2026-11-14T07:21:57.880Z"
+    }
+  ],
+  "investorData": {
+    "round": {
+      "name": "Seed Round",
+      "target": 750000,
+      "committed": 420000,
+      "remaining": 330000,
+      "valuationCap": 6500000,
+      "instrument": "Post-Money SAFE (20% Discount or $6.5M Cap)",
+      "closingDate": "Q4 2026",
+      "leadInvestor": "Horizon EdTech Ventures",
+      "minCheck": 25000
+    },
+    "syndicate": [
+      {
+        "name": "Horizon EdTech Fund",
+        "lead": true,
+        "amount": 250000,
+        "status": "Committed (Lead)",
+        "icon": "🏛️"
+      },
+      {
+        "name": "NextGen Student Capital",
+        "lead": false,
+        "amount": 100000,
+        "status": "Committed",
+        "icon": "⚡"
+      },
+      {
+        "name": "Dr. Evelyn Reed (Angel)",
+        "lead": false,
+        "amount": 40000,
+        "status": "Committed",
+        "icon": "🎓"
+      },
+      {
+        "name": "Campus Builders Syndicate",
+        "lead": false,
+        "amount": 30000,
+        "status": "Committed",
+        "icon": "🌐"
+      },
+      {
+        "name": "Available Allocation",
+        "lead": false,
+        "amount": 330000,
+        "status": "Open for Syndicate",
+        "icon": "💼"
+      }
+    ],
+    "metrics": {
+      "pilotArr": "$412,000",
+      "pilotCampuses": 14,
+      "activeStudents": "18,400+",
+      "retentionRate": "94.2%",
+      "avgContractValue": "$29,400",
+      "grossMargin": "86.4%",
+      "cacPayback": "4.8 Months",
+      "ltvCac": "5.6x",
+      "burnoutReduction": "78%"
+    },
+    "unitEconomics": [
+      {
+        "metric": "B2B Institutional SaaS License",
+        "value": "$18 / student / year",
+        "detail": "Annual recurring contract paid via Student Affairs & Health Services"
+      },
+      {
+        "metric": "B2C Student Pro Freemium",
+        "value": "$8 / month",
+        "detail": "Direct student subscription for advanced AI career studio & priority mentor matching"
+      },
+      {
+        "metric": "Blended Customer Acquisition Cost (CAC)",
+        "value": "$48",
+        "detail": "Organic campus virality and faculty advocacy drive near-zero marketing spend"
+      },
+      {
+        "metric": "Blended Lifetime Value (LTV)",
+        "value": "$268",
+        "detail": "High retention across 4-year degree progression"
+      },
+      {
+        "metric": "LTV / CAC Ratio",
+        "value": "5.6x",
+        "detail": "Top-decile SaaS unit economic efficiency"
+      },
+      {
+        "metric": "Gross Margins",
+        "value": "86.4%",
+        "detail": "Zero physical infrastructure, highly scalable cloud software"
+      },
+      {
+        "metric": "Net Revenue Retention (NRR)",
+        "value": "128%",
+        "detail": "Existing campuses expand student cohort seat allocations year-over-year"
+      }
+    ],
+    "useOfFunds": [
+      {
+        "category": "Platform Engineering & Nova AI Scaffolding",
+        "percentage": 45,
+        "amount": "$337,500",
+        "detail": "Fine-tuning safe empathetic AI models, cross-platform mobile apps, and real-time Web Audio synths"
+      },
+      {
+        "category": "Campus B2B Go-To-Market & University Pilots",
+        "percentage": 30,
+        "amount": "$225,000",
+        "detail": "Direct enterprise sales targeting 50 higher-ed and college prep institutions across US & Europe"
+      },
+      {
+        "category": "Clinical Well-being & Adolescent Neuroergonomics",
+        "percentage": 15,
+        "amount": "$112,500",
+        "detail": "Collaborative IRB-backed research trials on student stress mitigation"
+      },
+      {
+        "category": "Security, Privacy Compliance & Operations",
+        "percentage": 10,
+        "amount": "$75,000",
+        "detail": "SOC2 Type II, FERPA, COPPA, and GDPR enterprise certifications"
+      }
+    ],
+    "projections": [
+      {
+        "year": "Year 1 (Current Pilot)",
+        "arr": "$412,000",
+        "campuses": 14,
+        "students": "18,400",
+        "grossMargin": "86%"
+      },
+      {
+        "year": "Year 2 (Expansion)",
+        "arr": "$2,850,000",
+        "campuses": 65,
+        "students": "110,000",
+        "grossMargin": "88%"
+      },
+      {
+        "year": "Year 3 (Scale)",
+        "arr": "$7,400,000",
+        "campuses": 190,
+        "students": "380,000",
+        "grossMargin": "90%"
+      },
+      {
+        "year": "Year 4 (Market Leader)",
+        "arr": "$14,200,000",
+        "campuses": 420,
+        "students": "920,000",
+        "grossMargin": "92%"
+      }
+    ],
+    "deckSlides": [
+      {
+        "num": 1,
+        "tag": "EXECUTIVE SUMMARY",
+        "title": "The Teen & Student Cognitive Crisis",
+        "subtitle": "Gen-Z students face unprecedented levels of fragmentation, screen fatigue, and academic burnout.",
+        "stats": [
+          {
+            "label": "Severe Stress",
+            "val": "73%",
+            "note": "of undergraduates report chronic cognitive burnout"
+          },
+          {
+            "label": "Year-1 Attrition",
+            "val": "31%",
+            "note": "cite unmanaged stress and lack of peer guidance"
+          },
+          {
+            "label": "App Retention",
+            "val": "< 5%",
+            "note": "30-day retention of standalone meditation apps"
+          }
+        ],
+        "takeaway": "Institutions waste millions on reactive counseling waiting lists instead of proactive, compounding operating systems."
+      },
+      {
+        "num": 2,
+        "tag": "THE SOLUTION",
+        "title": "TeenVerse: Compounding Success & Well-being Ecosystem",
+        "subtitle": "A single, high-performance platform unifying daily habits, deep focus, encrypted reflections, and verified mentorship.",
+        "pillars": [
+          {
+            "name": "Compounding Goal Physics",
+            "desc": "Real-time habit multipliers and micro-action XP rewards."
+          },
+          {
+            "name": "Deep Focus Space",
+            "desc": "Binaural soundscapes, Pomodoro mono-tasking, distraction parking lot."
+          },
+          {
+            "name": "Zero-Knowledge Reflections",
+            "desc": "Encrypted mood logging protecting student psychological safety."
+          },
+          {
+            "name": "Ecosystem Alignment",
+            "desc": "Bridges students, verified mentors, caring parents, and university leads."
+          }
+        ],
+        "takeaway": "Students build resilience; mentors get actionable signal; universities boost retention."
+      },
+      {
+        "num": 3,
+        "tag": "MARKET OPPORTUNITY",
+        "title": "$48.2 Billion Global Market Size",
+        "subtitle": "At the convergence of Higher-Ed Student Retention, Secondary EdTech, and Digital Behavioral Health.",
+        "tiers": [
+          {
+            "name": "TAM",
+            "val": "$48.2B",
+            "desc": "Global Higher Ed & Secondary Student Success, LMS, and Student Mental Health"
+          },
+          {
+            "name": "SAM",
+            "val": "$12.4B",
+            "desc": "US & European University Student Affairs Software & EdTech Well-being Platforms"
+          },
+          {
+            "name": "SOM",
+            "val": "$1.8B",
+            "desc": "Beachhead: Top 250 Tier-1 Universities + 800 Premier College Prep Academies"
+          }
+        ],
+        "takeaway": "High-ticket institutional enterprise contracts reinforced by bottom-up student organic virality."
+      },
+      {
+        "num": 4,
+        "tag": "PRODUCT MOAT",
+        "title": "Proprietary Behavioral & Privacy Architecture",
+        "subtitle": "Why TeenVerse cannot be replicated by generic LMS or standalone consumer apps.",
+        "points": [
+          {
+            "title": "Zero-Knowledge Privacy Vault",
+            "desc": "Student private reflections are client-side encrypted; parents and institutions see macro aggregate wellness, never private entries."
+          },
+          {
+            "title": "Nova AI Adaptive Scaffolding",
+            "desc": "Non-hallucinogenic empathetic co-pilot providing timely metacognitive nudges during peak assignment stress."
+          },
+          {
+            "title": "Closed-Loop Multi-Stakeholder Flywheel",
+            "desc": "Students invite peers, parents fund pro memberships, and institutions license the full enterprise dashboard to satisfy accreditation requirements."
+          }
+        ],
+        "takeaway": "Creates unassailable network effects and enterprise switching costs."
+      },
+      {
+        "num": 5,
+        "tag": "TRACTION & VALIDATION",
+        "title": "Proven Enterprise Product-Market Fit",
+        "subtitle": "Pilot data demonstrating extraordinary engagement and clinical efficacy across 14 institutions.",
+        "metrics": [
+          {
+            "val": "18,400+",
+            "label": "Active Learners"
+          },
+          {
+            "val": "94.2%",
+            "label": "Monthly Retention Rate"
+          },
+          {
+            "val": "$412K",
+            "label": "Contracted Pilot ARR"
+          },
+          {
+            "val": "-78%",
+            "label": "Reported Academic Anxiety"
+          }
+        ],
+        "takeaway": "Net Revenue Retention (NRR) currently tracking at 128% with 0% logo churn."
+      },
+      {
+        "num": 6,
+        "tag": "BUSINESS MODEL",
+        "title": "High-Margin Hybrid B2B / B2C Model",
+        "subtitle": "Institutional annual software contracts supercharged by student self-serve upgrades.",
+        "economics": [
+          {
+            "title": "B2B Enterprise SaaS",
+            "val": "$18 / student / year",
+            "desc": "Annual recurring contract paid from university student success & wellness budget"
+          },
+          {
+            "title": "B2C TeenVerse Pro",
+            "val": "$8 / month",
+            "desc": "Direct student subscription for advanced AI career studio and priority 1-on-1 mentorship"
+          },
+          {
+            "title": "LTV / CAC Ratio",
+            "val": "5.6x",
+            "desc": "Blended LTV $268 against low $48 blended CAC driven by campus word-of-mouth"
+          },
+          {
+            "title": "Gross Margins",
+            "val": "86.4%",
+            "desc": "Pure software architecture with negligible server overhead"
+          }
+        ],
+        "takeaway": "Capital-efficient growth with a 4.8 month CAC payback period."
+      },
+      {
+        "num": 7,
+        "tag": "GO-TO-MARKET",
+        "title": "Campus Land-and-Expand Flywheel",
+        "subtitle": "A repeatable 3-phase acquisition engine that bypasses bureaucratic sales inertia.",
+        "phases": [
+          {
+            "phase": "Phase 1: Student Clubs & Campus Guilds",
+            "desc": "Free student guild workspaces drive organic grassroots adoption among 1,000+ students per school."
+          },
+          {
+            "phase": "Phase 2: Academic Department Pilots",
+            "desc": "Department chairs and faculty adopt TeenVerse for capstone cohorts and mentoring office hours."
+          },
+          {
+            "phase": "Phase 3: Campus-Wide Enterprise License",
+            "desc": "Deans of Student Life license the full campus analytics suite for retention and mental health compliance."
+          }
+        ],
+        "takeaway": "Grassroots adoption converts institutional procurement from cold sales into inbound demand."
+      },
+      {
+        "num": 8,
+        "tag": "COMPETITIVE ADVANTAGE",
+        "title": "Unrivaled Convergence of Focus, Health & Career",
+        "subtitle": "How TeenVerse outclasses legacy tools and point solutions across every critical dimension.",
+        "matrix": [
+          {
+            "dimension": "Proactive Well-being Nudges",
+            "teenverse": "Native AI Engine",
+            "lms": "None (Punitive Deadlines)",
+            "consumer": "Isolated Audio Only"
+          },
+          {
+            "dimension": "Compounding Academic Physics",
+            "teenverse": "Deep Focus & Habit Matrix",
+            "lms": "Static Gradebook",
+            "consumer": "None"
+          },
+          {
+            "dimension": "Multi-Role Alignment",
+            "teenverse": "Student + Mentor + Parent + School",
+            "lms": "Faculty / Admin Only",
+            "consumer": "Single User"
+          },
+          {
+            "dimension": "Privacy-First Architecture",
+            "teenverse": "Zero-Knowledge Encryption",
+            "lms": "Full Proctoring Surveillance",
+            "consumer": "Ad Monetized"
+          }
+        ],
+        "takeaway": "TeenVerse is the only ecosystem that unifies mental health, daily focus, and academic career outcomes."
+      },
+      {
+        "num": 9,
+        "tag": "FINANCIAL HORIZON",
+        "title": "Path to $14.2M ARR in 48 Months",
+        "subtitle": "Conservative expansion model based on contracted university pipeline and student virality.",
+        "projections": [
+          {
+            "year": "Year 1 (Current)",
+            "arr": "$412K",
+            "campuses": 14,
+            "students": "18.4K",
+            "margin": "86%"
+          },
+          {
+            "year": "Year 2 (Projected)",
+            "arr": "$2.85M",
+            "campuses": 65,
+            "students": "110K",
+            "margin": "88%"
+          },
+          {
+            "year": "Year 3 (Projected)",
+            "arr": "$7.4M",
+            "campuses": 190,
+            "students": "380K",
+            "margin": "90%"
+          },
+          {
+            "year": "Year 4 (Projected)",
+            "arr": "$14.2M",
+            "campuses": 420,
+            "students": "920K",
+            "margin": "92%"
+          }
+        ],
+        "takeaway": "Achieves cash-flow breakeven by Month 22 with remaining runway."
+      },
+      {
+        "num": 10,
+        "tag": "THE ASK & SYNDICATE",
+        "title": "Seed Round: $750,000 at $6.5M Post-Money Cap",
+        "subtitle": "Accelerating campus deployments and scaling the AI cognitive guidance architecture.",
+        "allocation": {
+          "raised": "$420,000 Committed (56%)",
+          "open": "$330,000 Allocation Available",
+          "milestone": "Funds 18 months of runway to reach 50+ enterprise campus contracts and $2.85M ARR."
+        },
+        "takeaway": "Join Horizon EdTech Ventures and tier-1 angels in defining the future of student success."
+      }
+    ]
+  },
+  "flashcards": [
+    {
+      "id": 1,
+      "topic": "Design Systems",
+      "front": "What is a Design Token?",
+      "back": "A semantic variable (color, spacing, typography) storing design decisions for unified cross-platform consistency.",
+      "category": "Design",
+      "mastery": "Mastered"
+    },
+    {
+      "id": 2,
+      "topic": "Cognitive Science",
+      "front": "What is the Pomodoro Focus Interval?",
+      "back": "25 minutes of mono-tasking deep work followed by a 5-minute cognitive reset.",
+      "category": "Wellness",
+      "mastery": "Learning"
+    },
+    {
+      "id": 3,
+      "topic": "Algorithms",
+      "front": "What is the time complexity of Binary Search?",
+      "back": "O(log n) — because the search space is cut in half on every step.",
+      "category": "Technology",
+      "mastery": "Learning"
+    },
+    {
+      "id": 4,
+      "topic": "Applied AI",
+      "front": "What is Prompt Grounding in LLMs?",
+      "back": "Supplying verified domain context to anchor model reasoning and prevent hallucinations.",
+      "category": "AI",
+      "mastery": "Mastered"
+    },
+    {
+      "id": 5,
+      "topic": "Mental Ergonomics",
+      "front": "What is the 20-20-20 visual rest protocol?",
+      "back": "Every 20 minutes of screen work, look at an object 20 feet away for 20 seconds to relax ciliary eye muscles.",
+      "category": "Wellness",
+      "mastery": "Review"
+    },
+    {
+      "id": 1794642433671,
+      "topic": "Physics",
+      "front": "What is entropy?",
+      "back": "Measure of disorder in a closed thermodynamic system.",
+      "category": "Science",
+      "mastery": "Learning"
+    }
+  ]
+}

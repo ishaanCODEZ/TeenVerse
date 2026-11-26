@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="emerald">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TeenVerse | Student Success & Digital Well-being Ecosystem</title>
+  <meta name="description" content="TeenVerse is an editorial, high-performance web platform empowering students with compounding academic progress, deep focus routines, private reflections, and career mentoring.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,400;0,500;1,400&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/app.css">
+</head>
+<body>
+  <!-- Interactive Particle Constellation Canvas -->
+  <canvas id="constellationCanvas" class="constellation-canvas" aria-hidden="true"></canvas>
+
+  <!-- Ambient Aurora Glow Orbs for Fluid Background Depth -->
+  <div class="ambient-mesh-container" aria-hidden="true">
+    <div class="mesh-orb orb-1"></div>
+    <div class="mesh-orb orb-2"></div>
+    <div class="mesh-orb orb-3"></div>
+  </div>
+
+  <!-- Confetti Celebration Canvas -->
+  <canvas id="confettiCanvas" class="confetti-canvas" aria-hidden="true"></canvas>
+
+  <!-- PUBLIC TOP NAVIGATION (STUDENT-FIRST) -->
+  <header class="public-landing-header" id="landingHeader">
+    <div class="landing-header-inner">
+      <div class="brand-badge brand-clickable" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+        <div class="brand-logo-modern">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+            <path d="M2 17l10 5 10-5"/>
+            <path d="M2 12l10 5 10-5"/>
+          </svg>
+        </div>
+        <span class="brand-name">TeenVerse</span>
+        <span class="brand-pill">Student Edition</span>
+      </div>
+
+      <div class="student-vibe-chips">
+        <span class="vibe-chip">🎧 Lo-Fi Focus</span>
+        <span class="vibe-chip">⚡ Daily Streaks</span>
+        <span class="vibe-chip">🧠 Smart Flashcards</span>
+        <span class="vibe-chip">🤖 Nova AI Buddy</span>
+      </div>
+
+      <nav class="landing-quick-nav">
+        <button type="button" class="btn btn-primary btn-sm" onclick="quickLaunchDemo('TEEN')">
+          <span>🚀 Jump In (Student Demo)</span>
+        </button>
+        <button type="button" class="btn btn-outline btn-sm investor-portal-btn" onclick="quickLaunchDemo('INVESTOR')" title="For Competition Judges & Angel Investors">
+          <span>💼 Investor Portal →</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- AUTH / LANDING SECTION -->
+  <section id="authSection" class="auth-wrapper">
+    <div class="auth-hero">
+      <div class="hero-live-badge">
+        <span class="badge-tag cat-learning">✨ THE ULTIMATE STUDENT STUDY &amp; WELL-BEING OS</span>
+        <span class="badge-tag cat-wellbeing">🌱 ZERO BURNOUT &middot; 100% FLOW</span>
+      </div>
+
+      <h1 class="auth-headline">Stop stressing homework.<br><span class="highlight-text">Lock into your flow.</span></h1>
+      <p class="auth-subtext">
+        The chill, high-performance workspace designed for high school and college students. Drop into deep focus with soothing lo-fi soundscapes, conquer your assignments with interactive flashcards, vent safely in your private journal, and level up with your personal Nova AI study buddy.
+      </p>
+
+      <div class="auth-features-grid">
+        <div class="feature-pill tilt-card">
+          <div class="feature-icon-box">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <div>
+            <strong>🎧 Deep Focus &amp; Lo-Fi Lounge</strong>
+            <span>Pomodoro sprints with rain, stream &amp; 432Hz binaural audio</span>
+          </div>
+        </div>
+
+        <div class="feature-pill tilt-card">
+          <div class="feature-icon-box">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          </div>
+          <div>
+            <strong>🧠 Smart Flashcard Decks</strong>
+            <span>Spaced repetition quiz games that award XP</span>
+          </div>
+        </div>
+
+        <div class="feature-pill tilt-card">
+          <div class="feature-icon-box">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3L12 3z"/></svg>
+          </div>
+          <div>
+            <strong>🤖 Nova AI Study Buddy</strong>
+            <span>Essay outlines, concept explainers &amp; friendly pep talks</span>
+          </div>
+        </div>
+
+        <div class="feature-pill tilt-card">
+          <div class="feature-icon-box">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div>
+            <strong>🔒 Private Mood &amp; Vent Journal</strong>
+            <span>100% encrypted, judgment-free daily headspace</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- LOGIN / DEMO ACCESS CARD -->
+    <div class="auth-card-container">
+      <div class="login-card tilt-card">
+        <div class="login-header">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+            <span class="login-tag">INSTANT 1-CLICK ACCESS</span>
+            <span class="badge-tag cat-learning" style="font-size:0.68rem">PICK A PERSONA</span>
+          </div>
+          <h2>Step Into Your Space</h2>
+          <p class="login-desc">Choose a role to immediately explore the live interactive experience.</p>
+        </div>
+
+        <!-- 5 Role Selectors -->
+        <div class="role-selector" id="roleSelector" role="tablist">
+          <button type="button" class="role-btn active" data-role="TEEN" data-email="ishaan@teenverse.demo">
+            <span class="role-icon-svg">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+            </span>
+            <span class="role-label">Student</span>
+          </button>
+          <button type="button" class="role-btn" data-role="MENTOR" data-email="mentor@teenverse.demo">
+            <span class="role-icon-svg">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+            </span>
+            <span class="role-label">Mentor</span>
+          </button>
+          <button type="button" class="role-btn" data-role="PARENT" data-email="parent@teenverse.demo">
+            <span class="role-icon-svg">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            </span>
+            <span class="role-label">Parent</span>
+          </button>
+          <button type="button" class="role-btn" data-role="INSTITUTION" data-email="admin@teenverse.demo">
+            <span class="role-icon-svg">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+            </span>
+            <span class="role-label">Campus</span>
+          </button>
+          <button type="button" class="role-btn role-btn-investor" data-role="INVESTOR" data-email="investor@teenverse.demo">
+            <span class="role-icon-svg">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="14" x="2" y="7" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+            </span>
+            <span class="role-label">Investor</span>
+          </button>
+        </div>
+
+        <!-- 1-Click Instant Demo Launch Bar -->
+        <div class="instant-launch-pill-row">
+          <span class="instant-launch-title">Quick 1-Click Launch:</span>
+          <div class="instant-launch-buttons">
+            <button type="button" class="btn-micro" onclick="quickLaunchDemo('TEEN')">🎓 Student</button>
+            <button type="button" class="btn-micro" onclick="quickLaunchDemo('MENTOR')">🧭 Mentor</button>
+            <button type="button" class="btn-micro" onclick="quickLaunchDemo('PARENT')">🏡 Parent</button>
+            <button type="button" class="btn-micro" onclick="quickLaunchDemo('INSTITUTION')">📊 Campus</button>
+            <button type="button" class="btn-micro btn-micro-accent" onclick="quickLaunchDemo('INVESTOR')">💼 Deal Room</button>
+          </div>
+        </div>
+
+        <form id="loginForm" class="auth-form">
+          <div class="form-group">
+            <label for="emailInput">Email Address</label>
+            <input type="email" id="emailInput" value="ishaan@teenverse.demo" required autocomplete="email" placeholder="name@teenverse.demo">
+          </div>
+
+          <div class="form-group">
+            <div class="label-row">
+              <label for="passwordInput">Password</label>
+              <span class="preset-badge">Default: 123456</span>
+            </div>
+            <input type="password" id="passwordInput" value="123456" required autocomplete="current-password">
+          </div>
+
+          <div id="loginError" class="auth-error-msg" hidden></div>
+
+          <button type="submit" class="btn btn-primary btn-block btn-lg" id="submitLoginBtn">
+            <span>Enter Workspace</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </button>
+        </form>
+
+        <div class="demo-credentials-box">
+          <div class="demo-cred-row">
+            <span class="cred-role">🎓 Student:</span>
+            <code>ishaan@teenverse.demo</code>
+          </div>
+          <div class="demo-cred-row">
+            <span class="cred-role">🧭 Mentor:</span>
+            <code>mentor@teenverse.demo</code>
+          </div>
+          <div class="demo-cred-row">
+            <span class="cred-role">🏡 Parent:</span>
+            <code>parent@teenverse.demo</code>
+          </div>
+          <div class="demo-cred-row">
+            <span class="cred-role">📊 Institution:</span>
+            <code>admin@teenverse.demo</code>
+          </div>
+          <div class="demo-cred-row highlight-cred">
+            <span class="cred-role">💼 Investor:</span>
+            <code>investor@teenverse.demo</code>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAIN APPLICATION SHELL -->
+  <section id="appSection" class="app-layout" hidden>
+    <!-- SIDEBAR NAVIGATION -->
+    <aside class="app-sidebar" id="appSidebar">
+      <div class="sidebar-top">
+        <div class="brand-badge brand-sidebar" onclick="navigateTo('home')">
+          <div class="brand-logo-modern">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          </div>
+          <span class="brand-name">TeenVerse</span>
+        </div>
+        <div class="workspace-indicator" id="workspaceLabel">STUDENT SPACE</div>
+      </div>
+
+      <!-- Quick Command Bar Trigger -->
+      <button type="button" class="btn-command-bar" id="openCommandPaletteBtn" title="Quick Search (Ctrl + K)">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <span>Quick search…</span>
+        <kbd class="kbd-pill">Ctrl K</kbd>
+      </button>
+
+      <!-- Main Navigation Links -->
+      <nav class="sidebar-nav" id="sidebarNav" aria-label="Main Navigation">
+        <!-- Injected via JavaScript based on role -->
+      </nav>
+
+      <!-- Sidebar Footer User Profile & Theme Palette Selector -->
+      <div class="sidebar-bottom">
+        <!-- Audio Visualizer Indicator (Shows pulsing bars when sound is active) -->
+        <div class="audio-visualizer-bar-wrap" id="audioVisualizerWrap" style="display:none">
+          <span class="vis-label">Soundscape Live</span>
+          <div class="vis-bars">
+            <span class="vis-bar"></span>
+            <span class="vis-bar"></span>
+            <span class="vis-bar"></span>
+            <span class="vis-bar"></span>
+            <span class="vis-bar"></span>
+          </div>
+        </div>
+
+        <!-- Theme Swatch Selector -->
+        <div class="theme-palette-picker">
+          <span class="theme-palette-label">Visual Theme</span>
+          <div class="theme-swatches">
+            <button type="button" class="theme-swatch active" data-theme-name="emerald" title="Emerald Zen (Calm Nature)"></button>
+            <button type="button" class="theme-swatch" data-theme-name="cyber" title="Midnight Cyber (Obsidian Glow)"></button>
+            <button type="button" class="theme-swatch" data-theme-name="oxford" title="Oxford Scholar (Academic Crimson & Ivory)"></button>
+            <button type="button" class="theme-swatch" data-theme-name="sunset" title="Sunset Solace (Warm Amber)"></button>
+            <button type="button" class="theme-swatch" data-theme-name="ocean" title="Nordic Ocean (Arctic Blue)"></button>
+          </div>
+        </div>
+
+        <div class="theme-toggle-row">
+          <button type="button" class="btn-sound" id="soundEffectsBtn" title="Audio Chimes Enabled">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+            <span>Sound Effects</span>
+          </button>
+        </div>
+
+        <div class="user-profile-card">
+          <div class="user-avatar" id="userAvatar">IM</div>
+          <div class="user-meta">
+            <span class="user-fullname" id="userNameDisplay">Ishaan Mehta</span>
+            <span class="user-role-tag" id="userRoleDisplay">Student Account</span>
+          </div>
+          <button type="button" class="btn-logout" id="logoutBtn" title="Sign Out">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/></svg>
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- MAIN VIEW AREA -->
+    <main class="app-main" id="mainContent">
+      <!-- Top Action Bar -->
+      <header class="app-topbar">
+        <div class="topbar-kicker">
+          <p class="section-kicker" id="viewKicker">STUDENT DASHBOARD</p>
+          <h1 class="view-title" id="viewTitle">Your week, in focus.</h1>
+        </div>
+
+        <div class="topbar-actions">
+          <!-- Return to Public Pitch & Landing -->
+          <button type="button" class="btn btn-ghost" id="exitToLandingBtn" onclick="returnToLanding()" title="Return to Public Pitch Showcase">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 18-6-6 6-6"/></svg>
+            <span>Pitch Showcase</span>
+          </button>
+
+          <!-- 1-Click Lo-Fi Focus Soundscapes -->
+          <button type="button" class="btn btn-ghost lofi-quick-btn" id="topbarLofiBtn" onclick="quickToggleLofi()" title="1-Click Lo-Fi Study Soundscapes (Rain, Stream, 432Hz)">
+            <span id="lofiIconIndicator">🎧</span>
+            <span id="lofiTextIndicator">Lo-Fi Beats</span>
+          </button>
+
+          <!-- Full-Screen Zen Mode Shortcut Button -->
+          <button type="button" class="btn btn-ghost" id="launchZenModeBtn" title="Launch Full-Screen Zen Focus Mode" onclick="openZenSanctuary()">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 3H5a2 2 0 0 0-2 2v3m18 0V5a2 2 0 0 0-2-2h-3m0 18h3a2 2 0 0 0 2-2v-3M3 16v3a2 2 0 0 0 2 2h3"/></svg>
+            <span>Zen Mode</span>
+          </button>
+
+          <div class="xp-streak-pill" id="xpStreakPill">
+            <span class="streak-item" title="Active Focus Streak">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" stroke="none" class="icon-accent-fire"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 3z"/></svg>
+              <strong id="streakCount">6</strong>d streak
+            </span>
+            <span class="divider"></span>
+            <span class="xp-item" title="Experience Points">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" stroke="none" class="icon-accent-zap"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+              <strong id="xpCount">1,420</strong> XP
+            </span>
+          </div>
+
+          <button type="button" class="btn btn-ghost btn-icon-only" id="notifButton" title="Notifications">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+            <span class="notif-badge" id="notifBadge">2</span>
+          </button>
+
+          <button type="button" class="btn btn-primary" id="primaryActionBtn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            <span>New Goal</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Dynamic View Container -->
+      <div class="view-viewport" id="dynamicView">
+        <!-- Rendered by app.js -->
+      </div>
+    </main>
+  </section>
+
+  <!-- IMMERSIVE ZEN SANCTUARY FULL-SCREEN OVERLAY -->
+  <div id="zenSanctuaryOverlay" class="zen-overlay" hidden>
+    <button type="button" class="btn-exit-zen" onclick="closeZenSanctuary()" title="Exit Zen Mode (ESC)">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      <span>Exit Zen Mode</span>
+    </button>
+    
+    <div class="zen-content-box">
+      <div class="zen-task-chip" id="zenTaskChip">Current Mono-Task: Complete UI/UX Token Taxonomy</div>
+      <div class="zen-timer-display" id="zenTimerDisplay">25:00</div>
+      
+      <div class="zen-controls">
+        <button type="button" class="btn btn-mint btn-lg" id="zenToggleTimerBtn" onclick="toggleTimer()">Begin Focus</button>
+        <button type="button" class="btn btn-outline btn-lg" style="color:#fff;border-color:rgba(255,255,255,0.3)" onclick="resetFocusTimer()">Reset</button>
+      </div>
+
+      <!-- Quick ambient soundscape selector in Zen Mode -->
+      <div class="zen-ambient-chips">
+        <button type="button" class="chip-btn" onclick="toggleAmbientSound('rain')">🌧️ Rain</button>
+        <button type="button" class="chip-btn" onclick="toggleAmbientSound('stream')">🌲 Forest Stream</button>
+        <button type="button" class="chip-btn" onclick="toggleAmbientSound('binaural')">🧘 432Hz Tone</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- FLOATING EXAMINER DEMO QUICK-SWITCH BAR (Visible when in workspace) -->
+  <div class="examiner-demo-bar" id="examinerDemoBar" hidden>
+    <div class="examiner-demo-inner">
+      <span class="examiner-tag">EXAMINER SHOWCASE:</span>
+      <div class="examiner-role-buttons">
+        <button type="button" class="btn-demo-switch" data-switch-role="TEEN" title="Switch to Student View">🎓 Student</button>
+        <button type="button" class="btn-demo-switch" data-switch-role="MENTOR" title="Switch to Mentor View">🧭 Mentor</button>
+        <button type="button" class="btn-demo-switch" data-switch-role="PARENT" title="Switch to Parent View">🏡 Parent</button>
+        <button type="button" class="btn-demo-switch" data-switch-role="INSTITUTION" title="Switch to Campus Intelligence View">📊 Campus</button>
+        <button type="button" class="btn-demo-switch btn-demo-switch-investor" data-switch-role="INVESTOR" title="Switch to Investor Deal Room">💼 Investor</button>
+      </div>
+      <button type="button" class="btn-demo-confetti" onclick="triggerConfetti()" title="Trigger Celebration Particles">🎉 Spark</button>
+    </div>
+  </div>
+
+  <!-- FLOATING NOVA AI COMPANION TRIGGER BUTTON -->
+  <button type="button" class="floating-ai-trigger" id="floatingAiBtn" title="Open Nova AI Companion" aria-label="Open Nova AI Companion">
+    <span class="ai-pulse"></span>
+    <span class="ai-icon-modern">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3L12 3z"/></svg>
+    </span>
+    <span class="ai-label">Nova AI</span>
+  </button>
+
+  <!-- NOVA AI SLIDE-OUT DRAWER -->
+  <div class="ai-drawer" id="aiDrawer" aria-hidden="true">
+    <div class="ai-drawer-header">
+      <div class="ai-drawer-title">
+        <div class="ai-icon-glow">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3L12 3z"/></svg>
+        </div>
+        <div>
+          <h3>Nova Companion</h3>
+          <span class="ai-status">Academic &amp; Mindful Guide · Neural Safe</span>
+        </div>
+      </div>
+      <div style="display:flex;gap:6px;align-items:center">
+        <button type="button" class="btn-icon-xs" id="toggleAiVoiceBtn" title="Toggle Voice Speech Output">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
+        </button>
+        <button type="button" class="btn-close-drawer" id="closeAiDrawerBtn" aria-label="Close Assistant">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="ai-chat-body" id="aiChatMessages">
+      <div class="ai-bubble incoming">
+        <div class="bubble-avatar-svg">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3L12 3z"/></svg>
+        </div>
+        <div class="bubble-content">
+          <p>Hi Ishaan! I'm Nova, your digital well-being and academic co-pilot. How is your energy feeling right now, and what can we make meaningful progress on today?</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Suggested prompt chips with vector icons -->
+    <div class="ai-prompt-chips" id="aiPromptChips">
+      <button type="button" class="chip-btn" data-prompt="I'm feeling a bit overwhelmed with assignments.">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        <span>Overwhelmed</span>
+      </button>
+      <button type="button" class="chip-btn" data-prompt="Help me plan my 3 big priorities for this week.">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+        <span>Plan my week</span>
+      </button>
+      <button type="button" class="chip-btn" data-prompt="How should I structure my UX portfolio case study?">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="14" x="2" y="7" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+        <span>Portfolio tips</span>
+      </button>
+      <button type="button" class="chip-btn" data-prompt="Let's start a 25-minute deep focus block with ambient sounds.">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        <span>Focus ritual</span>
+      </button>
+    </div>
+
+    <form class="ai-input-form" id="aiChatForm">
+      <input type="text" id="aiChatInput" placeholder="Ask Nova anything or share how you feel..." autocomplete="off">
+      <button type="submit" class="btn-ai-send" aria-label="Send message">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+      </button>
+    </form>
+  </div>
+
+  <!-- COMMAND PALETTE (CTRL + K) -->
+  <dialog id="commandPaletteModal" class="custom-dialog command-palette-dialog">
+    <div class="command-palette-card">
+      <div class="command-input-row">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        <input type="text" id="commandPaletteInput" placeholder="Type a command or jump to view (e.g. Focus, Habits, AI, Career)..." autofocus autocomplete="off">
+        <kbd class="kbd-pill">ESC</kbd>
+      </div>
+      <div class="command-results-list" id="commandResultsList">
+        <!-- Injected via JavaScript -->
+      </div>
+    </div>
+  </dialog>
+
+  <!-- NOTIFICATIONS DROPDOWN -->
+  <div class="notif-dropdown" id="notifDropdown" hidden>
+    <div class="notif-header">
+      <h4>Notifications &amp; Reminders</h4>
+      <button type="button" class="btn-text-sm" id="markAllReadBtn">Mark all read</button>
+    </div>
+    <div class="notif-list" id="notifList">
+      <!-- Populated dynamically -->
+    </div>
+  </div>
+
+  <!-- GENERAL PURPOSE MODAL -->
+  <dialog id="appModal" class="custom-dialog">
+    <div class="modal-dialog-content">
+      <button type="button" class="modal-close-btn" id="modalCloseBtn" aria-label="Close Modal">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <div id="modalContainer">
+        <!-- Dynamically injected modal content -->
+      </div>
+    </div>
+  </dialog>
+
+  <!-- 10-SLIDE INTERACTIVE COMPETITION PITCH DECK DIALOG -->
+  <dialog id="pitchDeckDialog" class="custom-dialog pitch-deck-dialog">
+    <div class="pitch-deck-container">
+      <div class="pitch-deck-header">
+        <div class="pitch-deck-branding">
+          <span class="badge-tag cat-career">SERIES SEED PITCH</span>
+          <span class="slide-indicator" id="slideIndicator">Slide 1 of 10</span>
+        </div>
+        <div class="pitch-deck-actions">
+          <button type="button" class="btn btn-mint btn-sm" onclick="quickLaunchDemo('INVESTOR')">Enter Deal Room</button>
+          <button type="button" class="modal-close-btn" onclick="closePitchDeckModal()" aria-label="Close Pitch Deck">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Slide viewport -->
+      <div class="pitch-deck-viewport" id="pitchDeckViewport">
+        <!-- Rendered dynamically -->
+      </div>
+
+      <!-- Controls -->
+      <div class="pitch-deck-footer">
+        <button type="button" class="btn btn-outline btn-sm" id="prevSlideBtn" onclick="prevPitchSlide()">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+          <span>Previous</span>
+        </button>
+
+        <div class="slide-dots-container" id="slideDotsContainer"></div>
+
+        <button type="button" class="btn btn-primary btn-sm" id="nextSlideBtn" onclick="nextPitchSlide()">
+          <span>Next</span>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+        </button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- CAMPUS ROI & VALUATION SIMULATOR DIALOG -->
+  <dialog id="campusRoiDialog" class="custom-dialog roi-simulator-dialog">
+    <div class="modal-dialog-content roi-modal-content">
+      <button type="button" class="modal-close-btn" onclick="closeCampusRoiModal()" aria-label="Close Simulator">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <div id="roiModalContainer">
+        <!-- Injected via JavaScript -->
+      </div>
+    </div>
+  </dialog>
+
+  <!-- VERIFIED COMPLETION CERTIFICATE DIALOG -->
+  <dialog id="certificateDialog" class="custom-dialog certificate-dialog">
+    <div class="modal-dialog-content certificate-modal-content">
+      <button type="button" class="modal-close-btn" onclick="closeCertificateModal()" aria-label="Close Certificate">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <div id="certificateContainer">
+        <!-- Injected dynamically -->
+      </div>
+    </div>
+  </dialog>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toastNotification" class="toast-popup" role="alert" aria-live="polite"></div>
+
+  <!-- SCRIPTS -->
+  <script src="/app.js"></script>
+</body>
+</html>
