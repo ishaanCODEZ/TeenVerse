@@ -1,7 +1,7 @@
-# 🌿 TeenVerse Quantum v3.5 — Student Success & Digital Well-being Ecosystem
-### *Engineered for Competition Finals & Series Seed Funding Rounds*
+🌿 TeenVerse Quantum v3.5 — Student Success & Digital Well-being Ecosystem
+Engineered for Competition Finals & Series Seed Funding Rounds
 
-**TeenVerse** is an all-in-one cognitive operating system designed to empower students to build compounding academic progress, protect their mental well-being, explore career trajectories, and collaborate with mentors, parents, and campus leaders.
+TeenVerse is an all-in-one cognitive operating system designed to empower students to build compounding academic progress, protect their mental well-being, explore career trajectories, and collaborate with mentors, parents, and campus leaders.
 
 Now elevated with an **Executive Investor Deal Room & 10-Slide Pitch Presentation Engine** to win competition finals and secure venture backing.
 
@@ -12,12 +12,14 @@ Now elevated with an **Executive Investor Deal Room & 10-Slide Pitch Presentatio
 TeenVerse runs with **zero external dependencies** using pure Node.js standard libraries:
 
 1. **Double-click [`start.bat`](file:///c:/Users/Ishaan-PC/Documents/Codex/2026-08-23/referenced-chatgpt-conversation-this-is-an/TeenVerse/start.bat)** (or run `./start.ps1` in PowerShell).
-2. The server will start and automatically open your default browser to **http://localhost:4000**.
+2. The server will start and automatically open your default browser to **# 🌱 TeenVerse – Student Success & Digital Well-being Ecosystem
+
+🚀 **Live Website:** [Visit TeenVerse](https://teenverse-y604.onrender.com/)**.
 3. You can also run `npm start` or `node server.js` from any terminal.
 
 ---
 
-## 🔑 Demo Role Credentials
+ 🔑 Demo Role Credentials
 
 | Persona | Email | Password | Included Experience |
 |---|---|---|---|
